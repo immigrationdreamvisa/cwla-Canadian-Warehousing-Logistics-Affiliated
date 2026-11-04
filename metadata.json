@@ -1,0 +1,6 @@
+{
+  "name": "CWLA - Canadian Warehousing Logistics Affiliated",
+  "description": "Official redesign of CWLA (Canadian Warehousing Logistics Affiliated). Connecting Canadian businesses with reliable warehousing, 3PL, fulfillment, and co-packing partners across Canada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
