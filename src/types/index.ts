@@ -6,7 +6,41 @@ export type PageView =
   | 'become-vendor' 
   | 'resources' 
   | 'how-it-works' 
+  | 'verify-offer'
   | 'contact';
+
+export type OfferStatus = 'Approved' | 'Sent' | 'Draft' | string;
+
+export interface OfferCompany {
+  _id: string;
+  name: string;
+  email?: string;
+  phone?: string;
+}
+
+export interface OfferFile {
+  url: string;
+  originalName?: string;
+  size?: number;
+  format?: string;
+}
+
+export interface OfferRecord {
+  _id: string;
+  reference: string;
+  status: OfferStatus;
+  company?: OfferCompany;
+  file?: OfferFile;
+  notes?: string;
+  createdAt?: string;
+}
+
+export interface OfferApiResponse {
+  success: boolean;
+  message: string;
+  data?: OfferRecord;
+  errors?: unknown[];
+}
 
 export type WarehouseType = 
   | 'Dry Warehouse'
