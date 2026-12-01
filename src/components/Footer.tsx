@@ -201,6 +201,11 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenLogin }) => {
                 </button>
               </li>
               <li>
+                <button onClick={() => onNavigate('verify-offer')} className="hover:text-teal-300 transition-colors text-left">
+                  Offer Letter Verification
+                </button>
+              </li>
+              <li>
                 <button onClick={() => onNavigate('contact')} className="hover:text-teal-300 transition-colors text-left">
                   Contact Office (Vancouver, BC)
                 </button>

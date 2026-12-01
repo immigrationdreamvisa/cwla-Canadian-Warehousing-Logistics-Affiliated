@@ -18,6 +18,7 @@ import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
 import { PartnerLoginModal } from './components/PartnerLoginModal';
 import { CityExplorer } from './components/CityExplorer';
+import { OfferVerification } from './components/OfferVerification';
 import { ArrowLeft } from 'lucide-react';
 
 interface SectionBreadcrumbProps {
@@ -142,6 +143,9 @@ export default function App() {
             {/* Resources and Articles */}
             <ResourcesSection />
 
+            {/* Offer Letter Verification & Document Lookup */}
+            <OfferVerification />
+
             {/* Contact Section */}
             <ContactSection />
           </>
@@ -253,6 +257,18 @@ export default function App() {
               onBack={() => handleNavigate('home')}
             />
             <ResourcesSection />
+          </div>
+        )}
+
+        {/* VIEW 9: OFFER LETTER VERIFICATION (Dedicated Section View) */}
+        {currentPage === 'verify-offer' && (
+          <div>
+            <SectionBreadcrumb
+              title="Offer Letter Verification"
+              subtitle="Verify official offer letter authenticity and inspect registered documents online"
+              onBack={() => handleNavigate('home')}
+            />
+            <OfferVerification />
           </div>
         )}
 

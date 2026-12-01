@@ -8,7 +8,8 @@ import {
   Lock,
   Mail,
   UserPlus,
-  HelpCircle
+  HelpCircle,
+  ShieldCheck
 } from 'lucide-react';
 
 interface NavbarProps {
@@ -106,6 +107,17 @@ export const Navbar: React.FC<NavbarProps> = ({
               </button>
 
               <button
+                onClick={() => onNavigate('verify-offer')}
+                className={`px-2.5 xl:px-3 py-2 text-xs xl:text-sm font-bold rounded-lg transition-colors cursor-pointer inline-flex items-center gap-1.5 ${currentPage === 'verify-offer'
+                  ? 'text-indigo-800 bg-indigo-50'
+                  : 'text-slate-700 hover:text-slate-900 hover:bg-slate-100/70'
+                  }`}
+              >
+                <ShieldCheck className="w-3.5 h-3.5 text-indigo-600" />
+                <span>Verify Offer</span>
+              </button>
+
+              <button
                 onClick={() => onNavigate('contact')}
                 className={`px-2.5 xl:px-3 py-2 text-xs xl:text-sm font-bold rounded-lg transition-colors cursor-pointer ${currentPage === 'contact'
                   ? 'text-teal-800 bg-teal-50'
@@ -158,6 +170,14 @@ export const Navbar: React.FC<NavbarProps> = ({
             </button>
 
             <button
+              onClick={() => { setMobileMenuOpen(false); onNavigate('verify-offer'); }}
+              className={`w-full text-left px-3 py-2 text-base font-bold rounded-lg ${currentPage === 'verify-offer' ? 'bg-indigo-50 text-indigo-800' : 'text-slate-800'
+                }`}
+            >
+              Verify Offer Letter
+            </button>
+
+            <button
               onClick={() => { setMobileMenuOpen(false); onNavigate('contact'); }}
               className={`w-full text-left px-3 py-2 text-base font-bold rounded-lg ${currentPage === 'contact' ? 'bg-teal-50 text-teal-800' : 'text-slate-800'
                 }`}
@@ -207,6 +227,15 @@ export const Navbar: React.FC<NavbarProps> = ({
         >
           <UserPlus className="w-5 h-5" />
           <span>Vendors</span>
+        </button>
+
+        <button
+          onClick={() => onNavigate('verify-offer')}
+          className={`flex flex-col items-center gap-0.5 p-1 text-[10px] font-bold transition-colors cursor-pointer ${currentPage === 'verify-offer' ? 'text-indigo-700' : 'text-slate-500 hover:text-slate-800'
+            }`}
+        >
+          <ShieldCheck className="w-5 h-5" />
+          <span>Verify Offer</span>
         </button>
 
         <button
