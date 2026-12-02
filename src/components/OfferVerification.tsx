@@ -13,7 +13,7 @@ import {
 } from 'lucide-react';
 import { OfferApiResponse, OfferFile, OfferRecord, OfferStatus } from '../types';
 
-const API_BASE_URL = 'https://offer-letter-app-one.vercel.app/api/v1/public/offers';
+const API_BASE_URL = 'https://offer-letter-app.onrender.com/api/v1/public/offers';
 const DEFAULT_COMPANY_ID = '6b0e5d5639b52e95573c6bac';
 
 interface OfferVerificationProps {
